@@ -1,0 +1,284 @@
+﻿<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+
+<head>
+<meta content="text/html; charset=utf-8" http-equiv="Content-Type" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Metal strip</title>
+<link rel="icon" type="image/png" href="../images/logo.png"/>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+<style>
+
+@font-face {
+    font-family: 'Victorian Std';
+    src: url('VictorianStd.otf') format('opentype'),
+    	url('VictorianStd.woff2') format('woff2'),
+        url('VictorianStd.woff') format('woff');
+}
+
+.button {
+  background-color: #ffde21;
+  border: none;
+  color:#000000;
+  padding: 15px 32px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  margin: 4px 2px;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: background-color 0.5s ease;
+  }
+.button:hover{
+	background-color: #111;
+	color:#ffffff;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  padding-top: 70px;
+  
+}
+
+.navbar {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        flex-wrap: wrap; 
+        background-color: white;
+        padding: 10px 20px;
+        border-bottom: 1px solid #ffde21;
+        z-index: 1000;
+        box-shadow: 0 2px 5px rgba(255, 222, 33, 1);
+        box-sizing: border-box;
+    }
+    .logo-container {
+        display: flex;
+        align-items: center;
+        flex: 1 1 auto;
+        min-width: 250px;
+    }
+    .logo-container img {
+        height: 50px;
+        margin-right: 10px;
+    }
+    .company-name {
+        font-size: 30px;
+        font-weight: bold;
+        color: #444;
+        white-space: nowrap;
+        font-family: 'Victorian Std';
+    }
+    .contact-info {
+        display: flex;
+        align-items: center;
+        gap: 15px;
+        font-size: 14px;
+        color: #555;
+        flex: 1 1 auto;
+        min-width: 250px;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+    .contact-info i {
+        color: #f4c542;
+        margin-right: 5px;
+    }
+    .nav-links {
+        display: flex;
+        gap: 15px;
+        flex: 1 1 auto;
+        min-width: 200px;
+        justify-content: flex-end;
+        flex-wrap: wrap;
+    }
+    .nav-links a {
+        text-decoration: none;
+        font-weight: bold;
+        color: #444;
+    }
+    .nav-links a:hover {
+        color: #f4c542;
+    }
+
+    /* Mobile responsive */
+    @media (max-width: 768px) {
+        .navbar {
+            flex-direction: column;
+            align-items: flex-start;
+        }
+        .contact-info, .nav-links {
+            justify-content: flex-start;
+            width: 100%;
+        }
+    }
+    
+.image-text-section {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  padding: 60px 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+  flex-wrap: wrap; /* stacks on small screens */
+}
+
+.image-container img {
+  width: 600px;
+  height: 600px;
+  object-fit: cover;
+  border-radius: 24px;
+}
+
+.text-container {
+  flex: 1;
+  min-width: 280px;
+}
+
+.text-container h2 {
+  font-size: 28px;
+  margin-bottom: 16px;
+}
+
+.text-container p {
+  font-size: 16px;
+  line-height: 1.6;
+}
+.product-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 30px;
+  font-size: 16px;
+}
+
+.product-table th,
+.product-table td {
+  border: 1px solid #ccc;
+  padding: 12px 16px;
+  text-align: left;
+}
+
+.product-table thead {
+  background-color: #f5f5f5;
+  font-weight: bold;
+}
+
+.product-table tbody tr:nth-child(even) {
+  background-color: #fafafa;
+}
+
+</style>
+</head>
+<body>
+
+<div class="navbar">
+    <div class="logo-container">
+        <img src="../images/logo.png" alt="Night Prince Hardware Logo"/>
+        <div class="company-name">Night Prince Hardware L.L.C</div>
+    </div>
+    <div class="contact-info">
+        <div><i class="fas fa-phone"></i>+971 58 539 3220</div>
+        <div><i class="fas fa-envelope"></i>juzer78652@hotmail.com</div>
+    </div>
+    <div class="nav-links">
+        <a href="../index.html">Home</a>
+        <a href="../products.html">Products</a>
+        <a href="../Contact.html">Contact</a>
+    </div>
+</div>
+<section class="image-text-section">
+  <div class="image-container">
+    
+  	<img alt="" src="../products/product%20cards/Metal%20strip.JPG" /></div>
+  
+  <div class="text-container">
+  
+    <p>
+	Versatile steel strip for fastening, bracing, and strapping in construction 
+	and industrial applications. Can be cut and shaped on-site for custom needs.</p>
+    <a href="https://wa.me/971585393220"><button class="button" >Inquire on Whatsapp</button></a>
+  <a href="mailto:juzer78652@hotmail.com"><button class="button">Inquire on email</button></a>
+  <a href="tel:+971585393220"><button class="button">Call us</button></a>
+
+
+   
+ <table class="product-table">
+  <thead>
+    <tr>
+      <th colspan="3">Size</th>  
+      </tr>
+  </thead>
+  <tbody>
+    <tr>		
+		<td>1/2"</td>
+		<td>3/4"</td>
+		<td>5/8"</td>
+	</tr>
+      </tbody>
+</table>
+ <table class="product-table">
+  <thead>
+    <tr>
+      <th colspan="4">Weight</th>  
+      </tr>
+  </thead>
+  <tbody>
+    <tr>		
+		<td>20kg</td>
+		<td>22kg</td>
+		<td>24kg</td>
+		<td>40kg</td>
+	</tr>
+      </tbody>
+</table>
+
+  </div>
+</section>
+
+</body>
+<footer style="background-color: #FFD700; padding: 30px 20px; color: black;">
+  <div style="display: flex; justify-content: space-around; flex-wrap: wrap; border-bottom: 2px solid black; padding-bottom: 20px;">
+
+    <!-- Address Section -->
+    <div style="text-align: center; max-width: 300px; margin: 10px;">
+      <h3>Address</h3>
+      <p>
+        Al Khor - 108 23 St - Ras Al Khor<br>
+        Industrial Area - منطقة صناعية ٢ - Dubai
+      </p>
+    </div>
+
+    <!-- Contact Section -->
+    <div style="text-align: center; max-width: 300px; margin: 10px;">
+      <h3>Contact</h3>
+      <p>04 2249613<br>+971 58 539 3220</br>nightprincehardware@gmail.com</p>
+
+      <div style="margin-top: 10px;">
+        <a href="https://wa.me/971585393220" style="margin: 0 8px; font-size: 22px; color: black;" aria-label="WhatsApp">
+          <i class="fab fa-whatsapp"></i>
+        </a>
+        <a href="mailto:nightprincehardware@gmail.com" style="margin: 0 8px; font-size: 22px; color: black;" aria-label="Email">
+          <i class="fas fa-envelope"></i>
+        </a>
+        <a href="tel:+971585393220" style="margin: 0 8px; font-size: 22px; color: black;" aria-label="Phone">
+          <i class="fas fa-phone"></i>
+        </a>
+
+        <a href="#contact" style="background-color: black; color: white; padding: 6px 12px; border-radius: 4px; text-decoration: none; margin-left: 10px;">
+          Contact
+        </a>
+      </div>
+    </div>
+
+  </div>
+  <div style="height: 30px;"></div>
+</footer>
+
+</html>
